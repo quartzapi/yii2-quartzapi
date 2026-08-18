@@ -1,0 +1,29 @@
+{
+    "name": "quartzapi/yii2-quartzapi",
+    "description": "Yii2 extension: generate PDFs via QuartzAPI (template + JSON → PDF)",
+    "type": "yii2-extension",
+    "keywords": ["yii2", "quartzapi", "pdf", "api", "documents"],
+    "license": "MIT",
+	"homepage": "https://quartzapi.com",
+    "authors": [
+        {
+            "name": "QuartzAPI",
+            "homepage": "https://quartzapi.com"
+        }
+    ],
+    "require": {
+        "php": ">=7.4.0",
+        "yiisoft/yii2": "~2.0.45",
+        "yiisoft/yii2-httpclient": "~2.0.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "quartzapi\\yii2\\": "src/"
+        }
+    },
+    "extra": {
+        "branch-alias": {
+            "dev-master": "1.0.x-dev"
+        }
+    }
+}
